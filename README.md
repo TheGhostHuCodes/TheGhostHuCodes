@@ -27,6 +27,7 @@ Hi there! I’m Yung-Jin (Joey) Hu — a passionate software engineer blending t
 
 ## 🚀 Selected Projects
 
+- [omiros](https://github.com/TheGhostHuCodes/omiros) - A home manager for normies
 - [klipper-config](https://github.com/TheGhostHuCodes/klipper-config) — Custom Klipper 3D printer configs  
 
 ## 🛣️ My Journey
